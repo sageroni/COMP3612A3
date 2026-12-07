@@ -14,7 +14,6 @@ router.handlePaintingByID(app);
 router.handlePaintingByGallery(app);
 router.handlePaintingByArtistID(app);
 router.handlePaintingInDateRange(app);
-router.handlePaintingByID(app);
 router.handlePaintingNameSearch(app);
 router.handlePaintingByColourSearch(app);
 
