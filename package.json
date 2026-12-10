@@ -1,13 +1,16 @@
 {
-  "name": "sample-api",
+  "name": "comp3612-a3-api",
   "version": "1.0.0",
-  "description": "A sample api to help learn Node",
+  "description": "A REST API for paintings, artists and galleries, which was built with Node and Express.",
   "main": "a3-api.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node a3-api.js"
   },
   "dependencies": {
     "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "type": "module"
 }
